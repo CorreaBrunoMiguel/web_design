@@ -90,7 +90,7 @@ Livro: **Principles of Web Design (6th Edition)**
 Autor: _Joel Sklar_
 ISBN: 978-1-305-25310-0
 
-[livro]()
+[livro](https://github.com/CorreaBrunoMiguel/web_design/blob/main/Principles_of_web_design_6th_edition_-_SklarJ.pdf)
 
 ---
 
