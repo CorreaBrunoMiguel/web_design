@@ -13,14 +13,9 @@ O projeto organiza exercícios, exemplos e pequenos sites em uma estrutura de **
 ## 📂 Estrutura
 
 ```tree
-principles-web-design/
+web-design/
 │
-├── capitulo-01/ # Fundamentos da Web e HTML
-├── capitulo-02/ # Estrutura semântica
-├── capitulo-03/ # Estilos com CSS
-├── capitulo-04/ # Layouts e design responsivo
-├── capitulo-05/ # JavaScript e interatividade
-├── capitulo-06/ # Projeto final integrador
+├── ch01-html5/
 │
 ├── .eslintrc.json
 ├── .prettierrc
@@ -47,7 +42,7 @@ Cada capítulo contém exemplos, exercícios e práticas relacionadas ao conteú
 ### 1. Clone o repositório
 
 ```github
-git clone https://github.com/SEU-USUARIO/principles-web-design.git
+git clone https://github.com/CorreaBrunoMiguel/web_design.git
 
 ```
 
@@ -55,7 +50,7 @@ git clone https://github.com/SEU-USUARIO/principles-web-design.git
 
 ```bash
 
-cd principles-web-design
+cd web-design
 
 ```
 
@@ -89,18 +84,13 @@ npm run format
 
 ---
 
-## 🌍 Deploy no GitHub Pages
-
-O projeto será publicado no GitHub Pages para fácil visualização.
-Link: [https://SEU-USUARIO.github.io/principles-web-design/](https://SEU-USUARIO.github.io/principles-web-design/)
-
----
-
 ## 📚 Referência
 
 Livro: **Principles of Web Design (6th Edition)**
 Autor: _Joel Sklar_
 ISBN: 978-1-305-25310-0
+
+[livro]()
 
 ---
 
@@ -109,9 +99,3 @@ ISBN: 978-1-305-25310-0
 Este repositório é voltado para estudos individuais, mas melhorias e sugestões são bem-vindas via **issues** ou **pull requests**.
 
 ---
-
-## 🔮 Roadmap
-
-- [ ] Exercícios práticos por capítulo
-- [ ] Desafios extras além do livro
-- [ ] Publicação no **GitHub Pages** para visualização online
